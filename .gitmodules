@@ -1,0 +1,4 @@
+[submodule "App/Vendor/cpr"]
+	path = App/Vendor/cpr
+	url = https://github.com/libcpr/cpr.git
+	branch = 1.11.x
